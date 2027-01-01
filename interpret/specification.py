@@ -417,7 +417,7 @@ def create_curvegen(csvv, covariator, regions, farmer='full', specconf=None, get
             elif clipping_cfg in ['boatpose', 'downdog']:
                 if clipping_cfg == 'boatpose':
                     cliplow = True
-                    ucurve_direction = 'boatpost'
+                    ucurve_direction = 'boatpose'
                 elif clipping_cfg == 'downdog':
                     cliplow = False
                     ucurve_direction = 'downdog'
